@@ -1,0 +1,135 @@
+=== 1. GET all students ===
+Status: 200
+[]
+
+=== 2.1. POST create student ===
+Status: 201
+{
+  "age": 20,
+  "first_name": "Олена",
+  "id": 1,
+  "last_name": "Коваленко"
+}
+
+=== 2.2. POST create student ===
+Status: 201
+{
+  "age": 22,
+  "first_name": "Максим",
+  "id": 2,
+  "last_name": "Бондар"
+}
+
+=== 2.3. POST create student ===
+Status: 201
+{
+  "age": 19,
+  "first_name": "Ірина",
+  "id": 3,
+  "last_name": "Шевченко"
+}
+
+=== 3. GET all students ===
+Status: 200
+[
+  {
+    "age": 20,
+    "first_name": "Олена",
+    "id": 1,
+    "last_name": "Коваленко"
+  },
+  {
+    "age": 22,
+    "first_name": "Максим",
+    "id": 2,
+    "last_name": "Бондар"
+  },
+  {
+    "age": 19,
+    "first_name": "Ірина",
+    "id": 3,
+    "last_name": "Шевченко"
+  }
+]
+
+=== 4. PATCH student 2 age ===
+Status: 200
+{
+  "age": 25,
+  "first_name": "Максим",
+  "id": 2,
+  "last_name": "Бондар"
+}
+
+=== 5. GET student 2 ===
+Status: 200
+{
+  "age": 25,
+  "first_name": "Максим",
+  "id": 2,
+  "last_name": "Бондар"
+}
+
+=== 6. PUT update student 3 ===
+Status: 200
+{
+  "age": 21,
+  "first_name": "Ірина-Марія",
+  "id": 3,
+  "last_name": "Ткаченко"
+}
+
+=== 7. GET student 3 ===
+Status: 200
+{
+  "age": 21,
+  "first_name": "Ірина-Марія",
+  "id": 3,
+  "last_name": "Ткаченко"
+}
+
+=== 8. GET all students ===
+Status: 200
+[
+  {
+    "age": 20,
+    "first_name": "Олена",
+    "id": 1,
+    "last_name": "Коваленко"
+  },
+  {
+    "age": 25,
+    "first_name": "Максим",
+    "id": 2,
+    "last_name": "Бондар"
+  },
+  {
+    "age": 21,
+    "first_name": "Ірина-Марія",
+    "id": 3,
+    "last_name": "Ткаченко"
+  }
+]
+
+=== 9. DELETE student 1 ===
+Status: 200
+{
+  "message": "Deleted"
+}
+
+=== 10. GET all students ===
+Status: 200
+[
+  {
+    "age": 25,
+    "first_name": "Максим",
+    "id": 2,
+    "last_name": "Бондар"
+  },
+  {
+    "age": 21,
+    "first_name": "Ірина-Марія",
+    "id": 3,
+    "last_name": "Ткаченко"
+  }
+]
